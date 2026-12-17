@@ -1,0 +1,24 @@
+{
+  "extensions": [
+    "~/.pi/agent/extensions/profiles.ts"
+  ],
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    {
+      "source": "npm:pi-web-access",
+      "extensions": [
+        "-index.ts"
+      ]
+    },
+    "npm:pi-subagents"
+  ],
+  "theme": "dark",
+  "hideThinkingBlock": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+  }
+}

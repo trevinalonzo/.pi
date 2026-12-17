@@ -1,0 +1,9 @@
+{
+  "name": "pi-extensions",
+  "private": true,
+  "dependencies": {
+    "pi-scraper": "^0.12.0",
+    "pi-subagents": "^0.31.0",
+    "pi-web-access": "^0.13.0"
+  }
+}

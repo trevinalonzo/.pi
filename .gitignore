@@ -1,0 +1,32 @@
+# --- Secrets (never commit) ---
+**/auth.json
+**/settings.local.json
+web-search.json
+**/web-search.json
+**/credentials.json
+**/*.pem
+**/*.key
+.env
+.env.*
+
+# --- Runtime / session state ---
+**/sessions/
+**/run-history.jsonl
+**/models-store.json
+agent/missions/
+agent/memory/
+**/index.db
+scraper/blobs/
+
+# --- Dependencies (reinstall, do not commit) ---
+**/node_modules/
+**/npm/node_modules/
+
+# --- Vendored upstream clone (see README install step) ---
+agent/skills/pi-skills/
+
+# --- Machine-specific ---
+**/trust.json
+**/last-seen-version.json
+**/bin/
+.DS_Store
